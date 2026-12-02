@@ -215,11 +215,11 @@
                 "id": 23007417,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T16:07:16Z",
-                "open_issues": 748,
+                "last_commit": "2026-12-02T13:52:35Z",
+                "open_issues": 743,
                 "owner": "colmap",
                 "repo": "colmap",
-                "stars": 13345,
+                "stars": 13354,
                 "topics": [
                   "computer-vision",
                   "geometry",
@@ -302,7 +302,7 @@
                 "open_issues": 333,
                 "owner": "openMVG",
                 "repo": "openMVG",
-                "stars": 6613,
+                "stars": 6614,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -415,11 +415,11 @@
                 "id": 23007417,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T16:07:16Z",
-                "open_issues": 748,
+                "last_commit": "2026-12-02T13:52:35Z",
+                "open_issues": 743,
                 "owner": "colmap",
                 "repo": "colmap",
-                "stars": 13345,
+                "stars": 13354,
                 "topics": [
                   "computer-vision",
                   "geometry",
@@ -491,11 +491,11 @@
                 "id": 35825593,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T05:21:29Z",
+                "last_commit": "2026-12-02T12:01:03Z",
                 "open_issues": 11,
                 "owner": "cdcseacave",
                 "repo": "openMVS",
-                "stars": 4331,
+                "stars": 4333,
                 "topics": [
                   "3d-reconstruction",
                   "dense-point-cloud",
@@ -674,7 +674,7 @@
                 "open_issues": 67,
                 "owner": "ethz-asl",
                 "repo": "okvis",
-                "stars": 1375,
+                "stars": 1376,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -695,7 +695,7 @@
                 "open_issues": 806,
                 "owner": "raulmur",
                 "repo": "ORB_SLAM2",
-                "stars": 10284,
+                "stars": 10285,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -837,7 +837,7 @@
                 "id": 15667250,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T07:25:56Z",
+                "last_commit": "2026-12-02T19:48:15Z",
                 "open_issues": 44,
                 "owner": "ceres-solver",
                 "repo": "ceres-solver",
@@ -911,7 +911,7 @@
                 "open_issues": 101,
                 "owner": "spotify",
                 "repo": "annoy",
-                "stars": 14342,
+                "stars": 14345,
                 "topics": [
                   "approximate-nearest-neighbor-search",
                   "c-plus-plus",
@@ -995,7 +995,7 @@
                 "open_issues": 99,
                 "owner": "wjakob",
                 "repo": "instant-meshes",
-                "stars": 6318,
+                "stars": 6325,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -1033,11 +1033,11 @@
                 "id": 75413130,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-14T06:53:08Z",
-                "open_issues": 1388,
+                "last_commit": "2026-12-02T23:08:15Z",
+                "open_issues": 1389,
                 "owner": "isl-org",
                 "repo": "Open3D",
-                "stars": 14272,
+                "stars": 14276,
                 "topics": [
                   "3d",
                   "3d-perception",
@@ -1170,7 +1170,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:42:01.338Z",
+    "last_updated": "2026-12-02T23:54:17.002Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers & resources linked to 3D reconstruction from images.",
