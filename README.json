@@ -44,7 +44,7 @@
                     "open_issues": 207,
                     "owner": "xdspacelab",
                     "repo": "openvslam",
-                    "stars": 2976,
+                    "stars": 2975,
                     "topics": [
                       "computer-vision",
                       "fisheye",
@@ -191,7 +191,7 @@
                 "open_issues": 40,
                 "owner": "snavely",
                 "repo": "bundler_sfm",
-                "stars": 1578,
+                "stars": 1582,
                 "topics": [
                   "3d-reconstruction",
                   "3d-vision",
@@ -215,11 +215,11 @@
                 "id": 23007417,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T13:52:35Z",
-                "open_issues": 743,
+                "last_commit": "2027-01-01T14:06:38Z",
+                "open_issues": 850,
                 "owner": "colmap",
                 "repo": "colmap",
-                "stars": 13354,
+                "stars": 13606,
                 "topics": [
                   "computer-vision",
                   "geometry",
@@ -274,7 +274,7 @@
                 "open_issues": 5,
                 "owner": "simonfuhrmann",
                 "repo": "mve",
-                "stars": 1065,
+                "stars": 1067,
                 "topics": [
                   "image-based-reconstruction",
                   "multi-view-stereo",
@@ -298,11 +298,11 @@
                 "id": 8096326,
                 "language": "C++",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-07T01:15:50Z",
-                "open_issues": 333,
+                "last_commit": "2026-12-31T02:43:39Z",
+                "open_issues": 332,
                 "owner": "openMVG",
                 "repo": "openMVG",
-                "stars": 6614,
+                "stars": 6637,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -323,17 +323,17 @@
               "description": "Python Simplified BSD license - Permissive",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "Open source Structure-from-Motion pipeline",
                 "homepage": "https://www.opensfm.org/",
                 "id": 26531519,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-30T13:27:06Z",
+                "last_commit": "2026-12-08T14:35:31Z",
                 "open_issues": 235,
                 "owner": "mapillary",
                 "repo": "OpenSfM",
-                "stars": 3830,
+                "stars": 3837,
                 "topics": [
                   "3d-reconstruction",
                   "opencv",
@@ -359,7 +359,7 @@
                 "open_issues": 46,
                 "owner": "sweeneychris",
                 "repo": "TheiaSfM",
-                "stars": 947,
+                "stars": 946,
                 "topics": [
                   "computer-vision",
                   "geometry",
@@ -391,7 +391,7 @@
                 "open_issues": 59,
                 "owner": "laurentkneip",
                 "repo": "opengv",
-                "stars": 1137,
+                "stars": 1136,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -415,11 +415,11 @@
                 "id": 23007417,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T13:52:35Z",
-                "open_issues": 743,
+                "last_commit": "2027-01-01T14:06:38Z",
+                "open_issues": 850,
                 "owner": "colmap",
                 "repo": "colmap",
-                "stars": 13354,
+                "stars": 13606,
                 "topics": [
                   "computer-vision",
                   "geometry",
@@ -467,7 +467,7 @@
                 "open_issues": 5,
                 "owner": "simonfuhrmann",
                 "repo": "mve",
-                "stars": 1065,
+                "stars": 1067,
                 "topics": [
                   "image-based-reconstruction",
                   "multi-view-stereo",
@@ -491,11 +491,11 @@
                 "id": 35825593,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T12:01:03Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-27T15:59:51Z",
+                "open_issues": 17,
                 "owner": "cdcseacave",
                 "repo": "openMVS",
-                "stars": 4333,
+                "stars": 4381,
                 "topics": [
                   "3d-reconstruction",
                   "dense-point-cloud",
@@ -583,7 +583,7 @@
                 "language": "C++",
                 "license": "GPL-3.0",
                 "last_commit": "2024-02-23T16:15:26Z",
-                "open_issues": 138,
+                "open_issues": 137,
                 "owner": "JakobEngel",
                 "repo": "dso",
                 "stars": 2459,
@@ -607,7 +607,7 @@
                 "open_issues": 3,
                 "owner": "plumonito",
                 "repo": "dtslam",
-                "stars": 133,
+                "stars": 132,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -628,7 +628,7 @@
                 "open_issues": 240,
                 "owner": "tum-vision",
                 "repo": "lsd_slam",
-                "stars": 2735,
+                "stars": 2734,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -649,7 +649,7 @@
                 "open_issues": 123,
                 "owner": "ethz-asl",
                 "repo": "maplab",
-                "stars": 2897,
+                "stars": 2899,
                 "topics": [
                   "mapping",
                   "not-matlab",
@@ -692,7 +692,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2024-05-15T07:48:28Z",
-                "open_issues": 806,
+                "open_issues": 805,
                 "owner": "raulmur",
                 "repo": "ORB_SLAM2",
                 "stars": 10285,
@@ -737,7 +737,7 @@
                 "open_issues": 193,
                 "owner": "uzh-rpg",
                 "repo": "rpg_svo",
-                "stars": 2238,
+                "stars": 2239,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -765,7 +765,7 @@
                 "open_issues": 31,
                 "owner": "dorian3d",
                 "repo": "DBoW2",
-                "stars": 948,
+                "stars": 950,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -784,7 +784,7 @@
                 "license": "BSD-3-Clause",
                 "last_commit": "2019-06-10T14:58:44Z",
                 "open_issues": 3,
-                "owner": "hlzz",
+                "owner": "tweishen",
                 "repo": "libvot",
                 "stars": 179,
                 "topics": [
@@ -837,11 +837,11 @@
                 "id": 15667250,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T19:48:15Z",
-                "open_issues": 44,
+                "last_commit": "2027-01-02T05:49:58Z",
+                "open_issues": 41,
                 "owner": "ceres-solver",
                 "repo": "ceres-solver",
-                "stars": 4619,
+                "stars": 4634,
                 "topics": [
                   "bfgs",
                   "bundle-adjustment",
@@ -873,11 +873,11 @@
                 "id": 3161336,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-11-23T20:03:57Z",
-                "open_issues": 5,
+                "last_commit": "2027-01-01T17:23:17Z",
+                "open_issues": 4,
                 "owner": "RainerKuemmerle",
                 "repo": "g2o",
-                "stars": 3483,
+                "stars": 3492,
                 "topics": [
                   "c-plus-plus",
                   "cpp",
@@ -908,10 +908,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2025-10-29T14:08:37Z",
-                "open_issues": 101,
+                "open_issues": 110,
                 "owner": "spotify",
                 "repo": "annoy",
-                "stars": 14345,
+                "stars": 14376,
                 "topics": [
                   "approximate-nearest-neighbor-search",
                   "c-plus-plus",
@@ -936,11 +936,11 @@
                 "id": 924286,
                 "language": "C++",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-05T17:28:06Z",
-                "open_issues": 37,
+                "last_commit": "2026-12-23T19:38:27Z",
+                "open_issues": 39,
                 "owner": "norlab-ulaval",
                 "repo": "libnabo",
-                "stars": 491,
+                "stars": 493,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -957,11 +957,11 @@
                 "id": 19349382,
                 "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-30T08:37:36Z",
-                "open_issues": 38,
+                "last_commit": "2026-12-27T22:24:08Z",
+                "open_issues": 7,
                 "owner": "jlblancoc",
                 "repo": "nanoflann",
-                "stars": 2713,
+                "stars": 2718,
                 "topics": [
                   "c-plus-plus",
                   "cpp",
@@ -995,7 +995,7 @@
                 "open_issues": 99,
                 "owner": "wjakob",
                 "repo": "instant-meshes",
-                "stars": 6325,
+                "stars": 6379,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:48:30.955Z"
@@ -1033,11 +1033,11 @@
                 "id": 75413130,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T23:08:15Z",
-                "open_issues": 1389,
+                "last_commit": "2027-01-01T02:26:35Z",
+                "open_issues": 1407,
                 "owner": "isl-org",
                 "repo": "Open3D",
-                "stars": 14276,
+                "stars": 14430,
                 "topics": [
                   "3d",
                   "3d-perception",
@@ -1170,7 +1170,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T23:54:17.002Z",
+    "last_updated": "2027-01-02T08:52:10.874Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers & resources linked to 3D reconstruction from images.",
@@ -1182,7 +1182,7 @@
       "open_issues": 6,
       "owner": "openMVG",
       "repo": "awesome_3DReconstruction_list",
-      "stars": 4443,
+      "stars": 4454,
       "topics": [
         "3d-reconstruction",
         "awesome-list",
